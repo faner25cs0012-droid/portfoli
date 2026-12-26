@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fanar Azba Ibrahim | Data Science Portfolio</title>
+    <style>
+        :root {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f8fafc;
+            --text-muted: #94a3b8;
+            --accent: #38bdf8;
+            --accent-hover: #0ea5e9;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.6;
+        }
+
+        header {
+            text-align: center;
+            padding: 80px 20px 60px;
+            background: linear-gradient(180deg, #1e293b 0%, #0f172a 100%);
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        header p.subtitle {
+            font-size: 1.2rem;
+            color: var(--accent);
+            margin-bottom: 20px;
+        }
+
+        header p.bio {
+            max-width: 650px;
+            margin: 0 auto 30px;
+            color: var(--text-muted);
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 10px 24px;
+            margin: 5px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .btn-primary {
+            background-color: var(--accent);
+            color: #0f172a;
+        }
+
+        .btn-primary:hover {
+            background-color: var(--accent-hover);
+        }
+
+        .btn-outline {
+            border: 1px solid var(--accent);
+            color: var(--accent);
+        }
+
+        .btn-outline:hover {
+            background-color: rgba(56, 189, 248, 0.1);
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        h2.section-title {
+            font-size: 1.8rem;
+            margin-bottom: 25px;
+            border-bottom: 2px solid var(--accent);
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+
+        .skills-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-bottom: 50px;
+        }
+
+        .skill-tag {
+            background-color: var(--card-bg);
+            color: var(--accent);
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 0.95rem;
+            border: 1px solid #334155;
+        }
+
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin-bottom: 50px;
+        }
+
+        .project-card {
+            background-color: var(--card-bg);
+            padding: 25px;
+            border-radius: 10px;
+            border: 1px solid #334155;
+            transition: transform 0.2s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--accent);
+        }
+
+        .project-card.featured {
+            border-color: var(--accent);
+            grid-column: 1 / -1;
+        }
+
+        .project-card h3 {
+            margin-bottom: 10px;
+            color: var(--text-main);
+        }
+
+        .project-card p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            margin-bottom: 15px;
+        }
+
+        .tech-stack {
+            font-size: 0.85rem;
+            color: var(--accent);
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+
+        .project-card a {
+            color: var(--text-main);
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 0.9rem;
+            border-bottom: 1px solid var(--accent);
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            background-color: var(--card-bg);
+            color: var(--text-muted);
+            border-top: 1px solid #334155;
+        }
+
+        footer a {
+            color: var(--accent);
+            text-decoration: none;
+            margin: 0 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Fanar Ezba Ibrahim</h1>
+        <p class="subtitle">Data Science Student | Machine Learning & Data Analysis</p>
+        <p class="bio">
+            Data Science student (2026–2027) based in Mosul, Iraq. Passionate about building end-to-end 
+            machine learning pipelines, data preprocessing, and turning raw data into meaningful predictions.
+        </p>
+        <!-- ضع ملف الـ Resume باسم resume.pdf بجانب هذا الملف لتعمل ميزة التحميل -->
+        <a href="resume.pdf" class="btn btn-primary" target="_blank">Download Resume (PDF)</a>
+        <a href="https://github.com/yourusername" class="btn btn-outline" target="_blank">GitHub Profile</a>
+    </header>
+
+    <div class="container">
+        <section id="skills">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="skills-grid">
+                <span class="skill-tag">Python</span>
+                <span class="skill-tag">Data Preprocessing</span>
+                <span class="skill-tag">Machine Learning</span>
+                <span class="skill-tag">Pandas & NumPy</span>
+                <span class="skill-tag">Scikit-learn</span>
+                <span class="skill-tag">Data Visualization</span>
+                <span class="skill-tag">Matplotlib & Seaborn</span>
+                <span class="skill-tag">SQL</span>
+                <span class="skill-tag">Git & GitHub</span>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid">
+                
+                <!-- المشروع الرئيسي الخاص بك -->
+                <div class="project-card featured">
+                    <h3>Bestselling Books Prediction: End-to-End Data Preprocessing & ML Pipeline</h3>
+                    <div class="tech-stack">Python • Pandas • NumPy • Scikit-learn • Matplotlib • Seaborn</div>
+                    <p>
+                        A complete, integrated pipeline designed to predict bestselling books. 
+                        The project covers the full data science lifecycle: data cleaning, handling missing values, 
+                        feature engineering, scaling, training multiple machine learning algorithms, and evaluating 
+                        model performance with clear visual insights.
+                    </p>
+                    <a href="https://github.com/yourusername/bestselling-books-ml" target="_blank">View Code on GitHub →</a>
+                </div>
+
+                <!-- مشاريع إضافية اختيارية لملء الصفحة -->
+                <div class="project-card">
+                    <h3>Exploratory Data Analysis (EDA)</h3>
+                    <div class="tech-stack">Python • Pandas • Seaborn</div>
+                    <p>
+                        Statistical analysis and visual storytelling exploring patterns, correlations, 
+                        and distributions within real-world datasets.
+                    </p>
+                    <a href="https://github.com/yourusername" target="_blank">View Project →</a>
+                </div>
+
+                <div class="project-card">
+                    <h3>Data Visualization Lab</h3>
+                    <div class="tech-stack">Python • Matplotlib • Excel / Power BI</div>
+                    <p>
+                        Creating clear, informative charts and dashboards to communicate analytical 
+                        findings effectively.
+                    </p>
+                    <a href="https://github.com/yourusername" target="_blank">View Project →</a>
+                </div>
+
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>Connect with me:</p>
+        <p style="margin: 15px 0;">
+            <a href="mailto:youremail@example.com">Email</a> |
+            <a href="https://linkedin.com/in/yourprofile" target="_blank">LinkedIn</a> |
+            <a href="https://github.com/yourusername" target="_blank">GitHub</a>
+        </p>
+        <p style="font-size: 0.85rem;">&copy; 2026 Fanar Ezba Ibrahim. Data Science Portfolio (2026–2027).</p>
+    </footer>
+
+</body>
+</html>
